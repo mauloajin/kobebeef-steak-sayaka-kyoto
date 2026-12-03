@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=7440553959828085795",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "神戸牛鉄板ステーキ沙耶香｜Kobe Beef Teppanyaki 京都烏丸",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "月曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "火曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "水曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "木曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "金曜日の営業時間": "12:00-14:59, 15:00-22:00",
+      "土曜日の営業時間": "12:00-14:59, 15:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.kobebeef-teppanyaki-steak-sayaka.com/",
+    "https://www.kobebeef-teppanyaki-steak-sayaka.com/予約ページ",
+    "https://www.google.com/maps?cid=7440553959828085795"
+  ],
+  "photoSource": {
+    "folder": "1VYZ31a-THzOJlRQpN8OjrEr3TpKEgyFu",
+    "hero": {
+      "driveId": "1A2IO_ew-xxFm5bORN6T-HLhLSUL8SFyg",
+      "title": "02_2.jpg",
+      "width": 1600,
+      "height": 1200
+    },
+    "detail": {
+      "driveId": "18b3W-3aEIx2nGrAKtpW47bdpMttUeBDd",
+      "title": "03_2.jpg",
+      "width": 1200,
+      "height": 1600
+    }
+  },
+  "omissions": [
+    "TableCheckリンクは投稿由来。公式予約ページの実際の遷移先を親側確認要。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
